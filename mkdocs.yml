@@ -1,15 +1,38 @@
 site_name: PCF Catalog
-theme: material
+site_description: APQC Process Classification Framework v7.3.2 — полный каталог элементов
+theme:
+  name: material
+  language: ru
+  features:
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - search.suggest
+    - toc.follow
 nav:
   - Home: index.md
-  - Vision and Strategy: vision_and_strategy/index.md
-  - Products and Services: products_and_services/index.md
-  - Market and Sell: market_and_sell/index.md
-  - Supply Chain: supply_chain/index.md
-  - Deliver Services: deliver_services/index.md
-  - Customer Service: customer_service/index.md
-  - Human Capital: human_capital/index.md
-  - Information Technology: information_technology/index.md
-  - Financial Resources: financial_resources/index.md
-  - Assets: assets/index.md
-  - Enterprise Risk: enterprise_risk/index.md
+  - "1 Разработка видения и стратегии": 1_develop-vision-and-strategy/index.md
+  - "2 Разработка и управление продуктами и услугами": 2_develop-and-manage-products-and-services/index.md
+  - "3 Маркетинг и продажи продуктов и услуг": 3_market-and-sell-products-and-services/index.md
+  - "4 Управление цепочкой поставок физических продуктов": 4_manage-supply-chain-for-physical-products/index.md
+  - "5 Оказание услуг": 5_deliver-services/index.md
+  - "6 Управление клиентским обслуживанием": 6_manage-customer-service/index.md
+  - "7 Развитие и управление человеческим капиталом": 7_develop-and-manage-human-capital/index.md
+  - "8 Управление информационными технологиями (ИТ)": 8_manage-information-technology-it/index.md
+  - "9 Управление финансовыми ресурсами": 9_manage-financial-resources/index.md
+  - "10 Приобретение, строительство и управление активами": 10_acquire-construct-and-manage-assets/index.md
+  - "11 Управление рисками предприятия, комплаенсом, устранением нарушений и устойчивостью": 11_manage-enterprise-risk-compliance-remediation-and-resiliency/index.md
+  - "12 Управление внешними связями": 12_manage-external-relationships/index.md
+  - "13 Развитие и управление бизнес-способностями": 13_develop-and-manage-business-capabilities/index.md
+plugins:
+  - search
+markdown_extensions:
+  - tables
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+extra_css:
+  - assets/stylesheets/extra.css
