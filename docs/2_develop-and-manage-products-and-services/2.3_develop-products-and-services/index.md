@@ -1,0 +1,37 @@
+---
+title: "2.3 Разработка продуктов и услуг"
+---
+
+# 2.3 Разработка продуктов и услуг
+
+*Develop products and services*
+
+**Уровень:** II · Группа процессов · **Код:** 2.3 · **ID:** 10062
+
+**Путь:** [2 Разработка и управление продуктами и услугами](../index.md)
+
+## Подэлементы (3)
+
+- [2.3.1 Проектирование и прототипирование продуктов и услуг — Design and prototype products and services](2.3.1_design-and-prototype-products-and-services/index.md)
+- [2.3.2 Тестирование рынка для новых или модифицированных продуктов и услуг — Test market for new or revised products and services](2.3.2_test-market-for-new-or-revised-products-and-services/index.md)
+- [2.3.3 Подготовка к производству/оказанию услуг — Prepare for production/service delivery](2.3.3_prepare-for-production-service-delivery/index.md)
+
+---
+
+## Метрики APQC (13)
+
+| Метрика | Категория | Ед. изм. | Формула |
+|---|---|---|---|
+| Average project cost of existing product/service improvements and extensions from the start and finish of the process group "develop products and services" | Cost Effectiveness | dollars | Average project cost from the start of the design and develop products/services process through the support product manufacturing or service delivery process for existing product/service improvement projects |
+| Average project cost of new product/service developments from the start and finish of the process group "develop products and services" | Cost Effectiveness | dollars | Average project cost from the start of the design and develop products/services process through the support product manufacturing or service delivery process for new product/service development projects |
+| Cycle time in days for existing product/service improvement and extension projects from the start of the process "design and prototype products and services" to the end of the process "test market for new or revised products and services" | Cycle Time | days | Cycle time in days from the start of the design and develop products/services process through the completion of the test market products/services process for existing product/service improvement projects |
+| Cycle time in days for new product/service development projects from the start of the process "design and prototype products and services" to the end of the process "test market for new or revised products and services" | Cycle Time | days | Cycle time in days from the start of the design and develop products/services process through the completion of the test market products/services process for new product/service development projects |
+| Number of FTEs (including external) that perform the process group "develop products and services" per $1 billion revenue | Process Efficiency | FTEs | (Number of FTEs who develop and manage products and services * (Percentage of total annual cost for new product/service development allocated to designing, building, and testing products/services + Percentage of total annual cost for new product/service development allocated to test marketing products/services + Percentage of total annual cost for new product/service development allocated to overall governance and program management) * 0.01) / (Total business entity revenue * 0.000000001) |
+| Number of product/service projects per FTE (including external) that performs the process group "develop products and services" | Staff Productivity | projects | Total number of projects / (Number of FTEs who develop and manage products and services * (Percentage of total annual cost for new product/service development allocated to designing, building, and testing products/services + Percentage of total annual cost for new product/service development allocated to test marketing products/services + Percentage of total annual cost for new product/service development allocated to overall governance and program management) * 0.01) |
+| Ratio of projects that enter the design and develop products/services phase to projects that enter the test market products/services phase | Process Efficiency | projects | Number of projects that enter the design and develop products/services phase / Number of projects that enter the test market products/services phase |
+| Ratio of projects that enter the test market products/services phase to projects that exit or complete the test market products/services phase | Process Efficiency | projects | Number of projects that enter the test market products/services phase / Number of projects that exit or complete the test market products/services phase |
+| Total cost to develop and manage products and services per project that exits or completes the test market products/services phase | Cost Effectiveness | dollars | (Total cost to generate new product/service ideas + Total cost to design and develop products/services + Total cost to test market products/services + Total cost to support product manufacturing or service delivery) / Number of projects that exit or complete the test market products/services phase |
+| Total cost to perform the process group "develop products and services" per $1,000 revenue | Cost Effectiveness | dollars | (Total annual cost for new product/service development  * (Percentage of FTEs performing product/service development are allocated to designing, building, and testing products/services + Percentage of FTEs performing product/service development are allocated to test marketing products/services + Percentage of FTEs performing product/service development are allocated to preparing for production or service delivery) * 0.01) / (Total business entity revenue * 0.0010) |
+| Total cost to perform the process group "develop products and services" per FTE (including external) | Cost Effectiveness | dollars | (Total annual cost for new product/service development  * (Percentage of FTEs performing product/service development are allocated to designing, building, and testing products/services + Percentage of FTEs performing product/service development are allocated to test marketing products/services + Percentage of FTEs performing product/service development are allocated to preparing for production or service delivery) * 0.01) / (Number of FTEs who develop and manage products and services * (Percentage of total annual cost for new product/service development allocated to designing, building, and testing products/services + Percentage of total annual cost for new product/service development allocated to test marketing products/services + Percentage of total annual cost for new product/service development allocated to overall governance and program management) * 0.01) |
+| Total cost to perform the process group "develop products and services" per product/service project | Cost Effectiveness | dollars | (Total annual cost for new product/service development  * (Percentage of FTEs performing product/service development are allocated to designing, building, and testing products/services + Percentage of FTEs performing product/service development are allocated to test marketing products/services + Percentage of FTEs performing product/service development are allocated to preparing for production or service delivery) * 0.01) / Total number of projects |
+| Total cost to support product manufacturing or service delivery per project that exits or completes the test market products/services phase | Cost Effectiveness | dollars | Total cost to support product manufacturing or service delivery / Number of projects that exit or complete the test market products/services phase |

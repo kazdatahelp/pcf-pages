@@ -1,0 +1,76 @@
+---
+title: "7.2 Поиск, привлечение и отбор сотрудников"
+---
+
+# 7.2 Поиск, привлечение и отбор сотрудников
+
+*Recruit, source, and select employees*
+
+**Уровень:** II · Группа процессов · **Код:** 7.2 · **ID:** 10410
+
+**Путь:** [7 Развитие и управление человеческим капиталом](../index.md)
+
+## Подэлементы (5)
+
+- [7.2.1 Управление заявками на персонал — Manage employee requisitions](7.2.1_manage-employee-requisitions/index.md)
+- [7.2.2 Поиск и подбор кандидатов — Recruit/Source candidates](7.2.2_recruit-source-candidates/index.md)
+- [7.2.3 Скрининг и отбор кандидатов — Screen and select candidates](7.2.3_screen-and-select-candidates/index.md)
+- [7.2.4 Управление приемом и повторным приемом на работу — Manage new hire/re-hire](7.2.4_manage-new-hire-re-hire/index.md)
+- [7.2.5 Управление информацией о кандидатах — Manage applicant information](7.2.5_manage-applicant-information/index.md)
+
+---
+
+## Метрики APQC (50)
+
+| Метрика | Категория | Ед. изм. | Формула |
+|---|---|---|---|
+| AI-специалисты наняты (count) | HR | чел |  |
+| Contingent new hires as a percentage of total new hires | Supplemental Information | percent | Contingent positions as a percentage of total new hires |
+| Cycle time in days from approval of job requisition to acceptance of job offer | Cycle Time | days | Cycle time in days from approval of job requisition to acceptance of job offer |
+| Cycle time in days from identifying the need to hire a new employee to approval of the job requisition | Cycle Time | days | Cycle time in days from identifying the need to hire a new employee to approval of job requisition |
+| Job offer acceptance rate for middle management/specialists | Process Efficiency | percent | Job offer acceptance rate for middle management/specialist employees |
+| Job offer acceptance rate for operational workers/office staff | Process Efficiency | percent | Job offer acceptance rate for operational worker/office staff employees |
+| Job offer acceptance rate for senior management/executives | Process Efficiency | percent | Job offer acceptance rate for senior management/executive employees |
+| Middle management/specialists new hires as a percentage of total new hires | Supplemental Information | percent | Middle management/specialist new hires percentage |
+| New hire satisfaction rate for the recruiting process | Process Efficiency | percent | Latest captured satisfaction rate of new hires with the recruiting experience |
+| Number of business entity employees per FTE that performs the process group "recruit, source, and select employees" | Staff Productivity | employees | Number of business entity employees / Number of FTEs who perform the process group "recruit, source, and select employees" |
+| Number of FTEs that perform the process group "recruit, source, and select employees" per $1 billion revenue | Process Efficiency | FTEs | Number of FTEs who perform the process group "recruit, source, and select employees" / (Total business entity revenue * .000000001) |
+| Number of hours invested by hiring decision makers per middle management/specialist new hire | Staff Productivity | hours | Number of hours invested by hiring decision makers per middle management/specialist new hire |
+| Number of hours invested by hiring decision makers per operational worker/office staff new hire | Staff Productivity | hours | Number of hours invested by hiring decision makers per operational worker/office staff new hire |
+| Number of hours invested by hiring decision makers per senior management/executive new hire | Staff Productivity | hours | Number of hours invested by hiring decision makers per senior management/executive new hire |
+| Number of monthly non-routine "recruit, source, and select employees" inquiries per business entity employee | Supplemental Information | inquiries | Number of non-routine inquiries received monthly for the process group "recruit, source, and select employees" / Number of business entity employees |
+| Number of monthly routine "recruit, source, and select employees" inquiries per business entity employee | Supplemental Information | inquiries | Number of routine inquiries received monthly for the process group "recruit, source, and select employees" / Number of business entity employees |
+| Number of new hires per "recruit, source, and select employees" FTE | Staff Productivity | new hires | Total number of new hires / Number of FTEs who perform the process group "recruit, source, and select employees" |
+| Operational workers/office staff new hires as a percentage of total new hires | Supplemental Information | percent | Operational workers/office workers new hires percentage |
+| Other cost to perform the process group "recruit, source, and select employees" as a percentage of total cost to perform the process | Supplemental Information | percent | (Costs other than personnel, systems, overhead, and outsourced to perform process group "recruit, source, and select employees" / Total cost to perform the process group "recruit, source, and select") * 100.0 |
+| Outsourced cost of the process group "recruit, source, and select employees" as a percentage of the total cost to perform the process group | Supplemental Information | percent | Percentage of total cost to perform the process group "recruit, source, and select employees" allocated to external cost |
+| Overhead and other costs of the process group "Recruit, source, and select employees" as a percentage of the total cost to perform the process group | Supplemental Information | percent | Percentage of internal cost to perform process group "recruit, source, and select employees" allocated to overhead and other costs * Percentage of total cost to perform the process group "recruit, source, and select employees" allocated to internal cost * 0.01 |
+| Overhead cost to perform the process group "recruit, source, and select employees" as a percentage of the total cost to perform the process group | Supplemental Information | percent | (Percentage of internal cost to perform process group "recruit, source, and select employees" allocated to overhead*Internal cost to perform the process group "recruit, source, and select")/Total cost to perform the process group "recruit, source, and select" |
+| Percentage of middle management/specialist positions filled by internal promotion for the past 3 years | Supplemental Information | percent | Percentage of management positions filled by internal promotion versus external recruitment for middle management/specialist employees for the past three years |
+| Percentage of new hire retention after 12 months | Supplemental Information | percent | (Percentage of middle management/specialist employees who joined in the past 12 months that are still within your business entity + Percentage of operational worker/office staff employees who joined in the past 12 months who are still within your business entity + Percentage of senior management/executive employees who joined in the past 12 months that are still within your business entity)/3 |
+| Percentage of new hires that originated from employee referrals | Supplemental Information | percent | Percentage of new hires from internal employee referrals |
+| Percentage of "recruit, source, and select employees" inquiries received that are non-routine | Supplemental Information | percent | (Number of non-routine inquiries received monthly for the process group "recruit, source, and select employees" / (Number of routine inquiries received monthly for the process group "recruit, source, and select employees" + Number of non-routine inquiries received monthly for the process group "recruit, source, and select employees")) * 100.0 |
+| Percentage of "recruit, source, and select employees" inquiries received that are routine | Supplemental Information | percent | Number of routine inquiries received monthly for the process group "recruit, source, and select employees"/(Number of routine inquiries received monthly for the process group "recruit, source, and select employees"+Number of non-routine inquiries received monthly for the process group "recruit, source, and select employees")*100 |
+| Percentage of "recruit, source, and select employees" inquiries received via channels other than e-mail, phone, and face-to-face | Supplemental Information | percent | Percentage of inquiries received monthly for the process group "recruit, source, and select employees" via channels other than e-mail, phone, and face-to-face interaction |
+| Percentage of "recruit, source, and select employees" inquiries received via digital communication channels | Supplemental Information | percent | Percentage of inquiries received for the process group "recruit, source and select employees" through digital communication channels |
+| Percentage of "recruit, source, and select employees" inquiries received via e-mail | Supplemental Information | percent | Percentage of the total inquiries received monthly for the process group "recruit, source, and select employees" via e-mail |
+| Percentage of "recruit, source, and select employees" inquiries received via face-to-face | Supplemental Information | percent | Percentage of inquiries received monthly for the process group "recruit, source, and select employees" via face-to-face interaction |
+| Percentage of "recruit, source, and select employees" inquiries received via non-digital communication channels | Supplemental Information | percent | Percentage of inquiries received for the process group "recruit, source and select employees" through non-digital communication channels |
+| Percentage of "recruit, source, and select employees" inquiries received via phone | Supplemental Information | percent | Percentage of inquiries received monthly for the process group "recruit, source, and select employees" via phone |
+| Percentage of "reward and retain employees" inquiries received via digital communication channels | Supplemental Information | percent | Percentage of inquiries received for the process group "reward and retain employees" through digital communication channels |
+| Percentage of "reward and retain employees" inquiries received via non-digital communication channels | Supplemental Information | percent | Percentage of inquiries received for the process group "reward and retain employees" through non-digital communication channels |
+| Percentage of senior management/executive positions filled by internal promotion for the past 3 years | Process Efficiency | percent | Percentage of management positions filled by internal promotion versus external recruitment for senior management/executive employees for the past three years |
+| Permanent full-time new hires as a percentage of total new hires | Supplemental Information | percent | Permanent full-time positions as a percentage of total new hires |
+| Permanent part-time new hires as a percentage of total new hires | Supplemental Information | percent | Permanent part-time positions as a percentage of total new hires |
+| Personnel cost to perform the process group "recruit, source, and select employees" as a percentage of the total cost to perform the process group | Supplemental Information | percent | Percentage of internal cost to perform process group "recruit, source, and select employees" allocated to personnel * Percentage of total cost to perform the process group "recruit, source, and select employees" allocated to internal cost * 0.01 |
+| Personnel cost to perform the process group "recruit, source, and select employees" per $1,000 revenue | Cost Effectiveness | dollars | (Percentage of internal cost to perform process group "recruit, source, and select employees" allocated to personnel * Percentage of total cost to perform the process group "recruit, source, and select employees" allocated to internal cost * 0.0001 * Total cost to perform the process group "recruit, source, and select") / (Total business entity revenue * 0.001) |
+| Personnel cost to perform the process group "recruit, source, and select employees" per business entity employee | Cost Effectiveness | dollars | (Percentage of internal cost to perform process group "recruit, source, and select employees" allocated to personnel * Percentage of total cost to perform the process group "recruit, source, and select employees" allocated to internal cost * 0.0001 * Total cost to perform the process group "recruit, source, and select") / Number of business entity employees |
+| Personnel cost to perform the process group "recruit, source, and select employees" per new hire | Cost Effectiveness | dollars | (Percentage of internal cost to perform process group "recruit, source, and select employees" allocated to personnel * Percentage of total cost to perform the process group "recruit, source, and select employees" allocated to internal cost * 0.0001 * Total cost to perform the process group "recruit, source, and select") / Total number of new hires |
+| Response time in hours for non-routine "recruit, source, and select employees" inquiries | Cycle Time | hours | Response time in hours for a non-routine inquiry for the process group "recruit, source, and select employees" |
+| Response time in hours for routine "recruit, source, and select employees" inquiries | Cycle Time | hours | Response time in hours for a routine inquiry for the process group "recruit, source, and select employees" |
+| Senior management/executives new hires as a percentage of total new hires | Supplemental Information | percent | Senior management/executive new hires percentage |
+| Systems cost to perform the process group "recruit, source, and select employees" as a percentage of the total cost to perform the process group | Supplemental Information | percent | Percentage of internal cost to perform process group "recruit, source, and select employees" allocated to systems * Percentage of total cost to perform the process group "recruit, source, and select employees" allocated to internal cost * 0.01 |
+| Systems cost to perform the process group "recruit, source, and select employees" per $1,000 revenue | Cost Effectiveness | dollars | (Percentage of internal cost to perform process group "recruit, source, and select employees" allocated to systems * Percentage of total cost to perform the process group "recruit, source, and select employees" allocated to internal cost * 0.0001 * Total cost to perform the process group "recruit, source, and select") / (Total business entity revenue * 0.001) |
+| Total cost to perform the process group "recruit, source, and select employees" per $1,000 revenue | Cost Effectiveness | dollars | Total cost to perform the process group "recruit, source, and select" / (Total business entity revenue * 0.001) |
+| Total cost to perform the process group "recruit, source, and select employees" per business entity employee | Cost Effectiveness | dollars | Total cost to perform the process group "recruit, source, and select" / Number of business entity employees |
+| Total cost to perform the process group "recruit, source, and select employees" per new hire | Cost Effectiveness | dollars | Total cost to perform the process group "recruit, source, and select" / Total number of new hires |
